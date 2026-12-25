@@ -1,0 +1,18 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "plugins.generic.bibmetricsfree.displayName"
+msgstr "BibMetrics (free)"
+
+msgid "plugins.generic.bibmetricsfree.description"
+msgstr "Shows views and downloads on every article page, from the usage statistics of OJS. Nothing to set up."
+
+msgid "plugins.generic.bibmetricsfree.views"
+msgstr "Views"
+
+msgid "plugins.generic.bibmetricsfree.downloads"
+msgstr "Downloads"
+
+msgid "plugins.generic.bibmetricsfree.link"
+msgstr "Article metrics by BibMetrics"
