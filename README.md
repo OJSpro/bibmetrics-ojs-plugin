@@ -1,4 +1,4 @@
-# BibMetrics (free) for OJS
+# BibMetrics Lite for OJS
 
 Shows two figures on every article page: **views** and **downloads**, taken from the usage statistics that OJS already collects.
 
@@ -10,13 +10,13 @@ Shows two figures on every article page: **views** and **downloads**, taken from
 
 ## Install
 
-1. Download `bibmetricsfree-<version>.tar.gz` from the [latest release](https://github.com/OJSpro/bibmetrics-ojs-plugin/releases/latest). Do not use the "Source code" files.
+1. Download `bibmetricslite-<version>.tar.gz` from the [latest release](https://github.com/OJSpro/bibmetrics-ojs-plugin/releases/latest). Do not use the "Source code" files.
 2. In OJS: Settings > Website > Plugins > Upload a new plugin. Choose the file.
-3. Tick the box beside "BibMetrics (free)".
+3. Tick the box beside "BibMetrics Lite".
 
 OJS adds new usage once a day, so today's readers show tomorrow.
 
-Tested on OJS 3.3.0-25, 3.4.0-13 and 3.5.0-7 with the default theme and PostgreSQL. It has no database queries of its own; it uses the statistics functions of OJS. Problems? Please open an issue.
+Tested on OJS 3.3.0-25, 3.4.0-13 and 3.5.0-7 with the default theme, on MySQL 8.4 and PostgreSQL. It has no database queries of its own; it uses the statistics functions of OJS. Problems? Please open an issue.
 
 ## Other languages
 

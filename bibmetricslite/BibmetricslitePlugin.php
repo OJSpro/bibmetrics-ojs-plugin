@@ -1,13 +1,13 @@
 <?php
 
 /**
- * @file plugins/generic/bibmetricsfree/BibmetricsfreePlugin.php
+ * @file plugins/generic/bibmetricslite/BibmetricslitePlugin.php
  *
  * Shows an article's views and downloads, from OJS's own usage statistics, on its page. OJS 3.4 and 3.5.
- * (OJS 3.3 loads BibmetricsfreePlugin.inc.php through index.php.)
+ * (OJS 3.3 loads BibmetricslitePlugin.inc.php through index.php.)
  */
 
-namespace APP\plugins\generic\bibmetricsfree;
+namespace APP\plugins\generic\bibmetricslite;
 
 use APP\core\Application;
 use APP\core\Services;
@@ -15,7 +15,7 @@ use PKP\plugins\GenericPlugin;
 use PKP\plugins\Hook;
 use PKP\plugins\PluginRegistry;
 
-class BibmetricsfreePlugin extends GenericPlugin
+class BibmetricslitePlugin extends GenericPlugin
 {
     public function register($category, $path, $mainContextId = null)
     {
@@ -28,7 +28,7 @@ class BibmetricsfreePlugin extends GenericPlugin
 
     public function getDisplayName()
     {
-        return $this->text('displayName', 'BibMetrics (free)');
+        return $this->text('displayName', 'BibMetrics Lite');
     }
 
     public function getDescription()
@@ -56,7 +56,7 @@ class BibmetricsfreePlugin extends GenericPlugin
     /** A journal language without a translation gets the English words, never "##key##". */
     private function text(string $key, string $english): string
     {
-        $text = (string) __('plugins.generic.bibmetricsfree.' . $key);
-        return $text === '' || str_contains($text, 'bibmetricsfree.') ? $english : $text;
+        $text = (string) __('plugins.generic.bibmetricslite.' . $key);
+        return $text === '' || str_contains($text, 'bibmetricslite.') ? $english : $text;
     }
 }

@@ -1,14 +1,14 @@
 <?php
 
 /**
- * @file plugins/generic/bibmetricsfree/BibmetricsfreePlugin.inc.php
+ * @file plugins/generic/bibmetricslite/BibmetricslitePlugin.inc.php
  *
  * The same plugin for OJS 3.3, which has other class names and another statistics table.
  */
 
 import('lib.pkp.classes.plugins.GenericPlugin');
 
-class BibmetricsfreePlugin extends GenericPlugin
+class BibmetricslitePlugin extends GenericPlugin
 {
     public function register($category, $path, $mainContextId = null)
     {
@@ -21,7 +21,7 @@ class BibmetricsfreePlugin extends GenericPlugin
 
     public function getDisplayName()
     {
-        return $this->text('displayName', 'BibMetrics (free)');
+        return $this->text('displayName', 'BibMetrics Lite');
     }
 
     public function getDescription()
@@ -53,7 +53,7 @@ class BibmetricsfreePlugin extends GenericPlugin
     /** A journal language without a translation gets the English words, never "##key##". */
     private function text($key, $english)
     {
-        $text = (string) __('plugins.generic.bibmetricsfree.' . $key);
-        return $text === '' || strpos($text, 'bibmetricsfree.') !== false ? $english : $text;
+        $text = (string) __('plugins.generic.bibmetricslite.' . $key);
+        return $text === '' || strpos($text, 'bibmetricslite.') !== false ? $english : $text;
     }
 }
